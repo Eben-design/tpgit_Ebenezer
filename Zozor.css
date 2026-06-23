@@ -1,0 +1,143 @@
+* {
+    margin: 0px;
+ }@font-face {
+     font-family: "ballpark";
+     src: 
+     local("ballpark") 
+     url('polices/ballpark.eot'), 
+     url('polices/ballpark.svg'),
+     url('polices/ballpark.ttf'),
+     url('polices/ballpark.woff');
+ }
+@font-face {
+    font-family: "dayrom";
+    src: 
+    local("dayrom") 
+    url('polices/dayrom.eot'), 
+    url('polices/dayrom.svg'),
+    url('polices/dayrom.ttf'),
+    url('polices/dayrom.woff');
+}
+body{
+    background-image: url('images/fond_jaune.png');
+}
+.zozor{
+    text-align: end;
+    margin-right: 30%;
+    font-family: ballpark;
+}
+ul a, .carnet{
+    color: black;
+    font-family: dayrom;
+    text-decoration: none;
+}
+.separateur{
+    width: 100%;
+    height: 10px;  
+    background-image: url('images/separateur.png');
+    background-repeat: repeat-x;
+}
+.separateur_1{
+    width: 100%;
+    height: 10px;
+    background-image: url('images/separateur.png');
+    background-repeat: repeat-x;
+}
+.Banniere{
+    margin: auto;
+    width: 90%;
+    height: 200px;
+    border: 1px solid ;
+    border-radius: 10px;
+    border-color: none;
+    background-image: url('images/sanfrancisco.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: end;
+}
+.font-noir{
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    width: 100%;
+    border: 1px solid black;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.font-noir_1{
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    width: 100%;
+    border: 1px solid black;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.font-rouge{
+    background-color: rgb(134, 14, 14);
+    margin: 10px;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 125px;
+}
+.degrade_rouge{
+    display: flex;
+    align-self: self-end;
+    justify-self: center;
+    width: 99%;
+    height: 2px;
+    margin-bottom: -5px;
+    padding: 0px;
+    box-shadow: 0px -20px 6px rgb(199, 194, 194);
+}
+.voir_article{
+    padding: 5px;
+    color: white;
+    text-decoration: none;
+}
+.retour{
+    margin-left: 10px;
+}
+.epingle{
+    display: flex;
+    align-items: center;
+    height: 10%;
+}
+h3{
+    font-family: dayrom;
+}
+.ico_epingle{
+    width: 25px;
+    height: 25px;
+}
+.bull{
+    width: 10px;
+    height: 10px;
+    position: relative;
+    top: 60%;
+    right: -2%;
+    z-index: 2;
+}
+aside{
+    position: relative;
+    border: 1px solid rgb(85, 85, 85);
+    border-radius: 10px;
+}
+.zorzor_classe{
+    display: flex;
+    align-self: center;
+    margin-top: 15px;
+ }
+ .a_propos{
+    color: rgb(223, 223, 223);
+    font-family: dayrom;
+}
+.texte_2{
+    color: rgb(223, 223, 223);
+    font-size: 12px;
+    font-family: dayrom;
+}
+.ico_top{
+    width: 40px;
+    height: 20px;
+}
